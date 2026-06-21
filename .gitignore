@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+coverage/
+verification/
+*.tsbuildinfo
+dev-server.*.log
+.env*
+!.env.example
